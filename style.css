@@ -1,0 +1,98 @@
+/* Car Guide's public pages: one stylesheet, light and dark, phone first. No web fonts, no scripts. */
+
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --text: #15181d;
+  --muted: #5b6370;
+  --line: #d9dde4;
+  --accent: #c8102e;
+  --accent-soft: #fbe7ea;
+  --focus: #1f6feb;
+  --radius: 14px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111418;
+    --surface: #1a1e24;
+    --text: #e9ecf1;
+    --muted: #9aa3b1;
+    --line: #2e343e;
+    --accent: #ff5a6e;
+    --accent-soft: #3a1d23;
+    --focus: #58a6ff;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--accent); text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+
+.top, main, .foot { max-width: 680px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding-top: 16px; padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+.brand img { width: 32px; height: 32px; }
+.top nav { display: flex; gap: 16px; font-size: .95rem; }
+.top nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.top nav a[aria-current="page"] { color: var(--text); }
+
+main { padding-top: 24px; padding-bottom: 32px; }
+
+h1, h2 { line-height: 1.2; letter-spacing: -.01em; }
+h1 { font-size: 1.9rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+p { margin: 0 0 .9rem; }
+ul { margin: 0 0 .9rem; padding-left: 1.25rem; }
+li + li { margin-top: .35rem; }
+
+.lead { font-size: 1.1rem; color: var(--muted); }
+.meta { color: var(--muted); font-size: .9rem; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin: 0 0 16px;
+}
+.card > :last-child { margin-bottom: 0; }
+.note { background: var(--accent-soft); border-color: transparent; }
+
+.links { list-style: none; padding: 0; display: grid; gap: 12px; }
+.links li + li { margin-top: 0; }
+.links a {
+  display: block; padding: 14px 18px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--line);
+  color: var(--text); text-decoration: none; font-weight: 600;
+}
+.links a span { display: block; color: var(--muted); font-weight: 400; font-size: .95rem; }
+
+.mail { word-break: break-all; font-weight: 600; }
+
+.foot {
+  padding-top: 16px; padding-bottom: 32px;
+  border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .9rem;
+}
+.foot a { color: var(--muted); }

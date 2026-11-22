@@ -1,0 +1,7 @@
+.DS_Store
+.codex/worktrees/
+.claude/worktrees/
+.derivedData/
+build/
+.gradle/
+.project-operation-lock/
