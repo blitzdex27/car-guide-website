@@ -1,5 +1,19 @@
 # Handoff log
 
+## 2026-11-27: Practice Lot's privacy policy and support pages
+
+- **Why:** Dexter is setting up App Store Connect for Practice Lot and approved publishing its own privacy policy and
+  support pages (`docs/decisions.md`).
+- **What changed:** `practice-lot/index.html`, `privacy.html` and `support.html`, and the README's list of pages.
+- **Facts from the app:** the privacy policy's list of what's kept comes from the web app's `js/store.js`, as the
+  files Practice Lot loads use it (`editions/simulator.files` at the web app's review work, 32f5a11): the car it
+  shows, the level of drills, and the Settings switches. It keeps no score. The support page's answers name
+  Settings and its "Vibration" switch, and the handbooks the tips name.
+- **Verified:** each page in light and dark at 375 px and 1280 px, served locally: no sideways scroll, the icon and
+  stylesheet load, the links between the three pages work, and nothing is loaded from another site.
+- **Next:** App Store Connect uses `practice-lot/privacy.html` (privacy policy), `practice-lot/support.html`
+  (support) and `practice-lot/` (marketing). Keep them in step with the app.
+
 ## 2026-11-22: The privacy policy and support pages
 
 Car Guide / website repository structure generated, then filled with the site App Store Connect and the app link to:
