@@ -1,5 +1,21 @@
 # Handoff log
 
+## 2026-11-28: Practice Lot's optional tips on its privacy and support pages
+
+- **Why:** Practice Lot 1.0 offers three optional tips (consumable in-app purchases that unlock nothing) in its
+  Settings, in the iOS app only. Dexter approved saying so on the two pages.
+- **What changed:**
+  - `practice-lot/privacy.html` gains "Optional tips": Apple handles the purchase, the app never sees payment details
+    or who paid, sales reports show counts by country or region, and the app stores nothing about tips. The
+    effective date is now 28 November 2026.
+  - `practice-lot/support.html`: "Does it need the internet?" mentions tips, and two new answers cover what a tip
+    gets you (nothing extra) and refunds (through Apple at reportaproblem.apple.com).
+- **Facts from the app:** the web app's `js/tips.js` and `js/views/settings.js` (e71a9a9) and the iOS app's
+  `Sources/App/Tips.swift`, which stores nothing.
+- **Verified:** both pages at 375 px (light and dark, in a 375 px frame) and 1280 px: no sideways scroll, the new link
+  works. App Privacy in App Store Connect stays "Data Not Collected".
+- **Next:** none. Keep the pages in step with the app.
+
 ## 2026-11-27: Practice Lot's privacy policy and support pages
 
 - **Why:** Dexter is setting up App Store Connect for Practice Lot and approved publishing its own privacy policy and
