@@ -1,5 +1,15 @@
 # Handoff log
 
+## 2026-12-01: Practice Lot's home page says 24 drills
+
+- **Why:** Practice Lot 1.0.0 goes to App Review as build 5, with the web app's three new Tricky spots drills
+  (web-app fa4bc7f): 24 drills, 9 Basic and 15 Advanced. The page said 21. Dexter asked for the marketing, privacy
+  and support pages to be reviewed before he submits.
+- **What changed:** `practice-lot/index.html`, "Its 21 drills" to "Its 24 drills". Nothing else on the three pages
+  needed changing: the launch screen and the new drills change nothing the privacy policy or support page says.
+- **Verified:** the live pages read on 2026-12-01: all three load (200), and each gives app.support@dekideks.com.
+- **Next:** none. Keep the pages in step with the app.
+
 ## 2026-11-28: Practice Lot's optional tips on its privacy and support pages
 
 - **Why:** Practice Lot 1.0 offers three optional tips (consumable in-app purchases that unlock nothing) in its
