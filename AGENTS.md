@@ -19,8 +19,6 @@
   inactive task's reproducible output using cleanup's build-only option; keep the source worktree.
 - Address review feedback in a fresh worktree from the same branch, push it, and repeat cleanup. Never remove
   another agent's worktree, unpushed work, shared caches, global DerivedData, SDKs or simulators wholesale.
-- Do not run Mac builds, tests, simulators or emulators while Dexter is gaming. Stop only devices and daemons
-  you started. An Android emulator needs Dexter's OK for this session; at most one per machine.
 - Secrets stay outside the development workspace. Never read or print tokens, keys or keyrings.
 - Use mise for runtime versions and Homebrew/Brewfiles for system tools. On a setup failure, run the workspace
   `doctor` first and report sign-ins, installers or sudo steps Dexter must handle.
