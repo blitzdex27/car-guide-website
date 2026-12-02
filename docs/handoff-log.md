@@ -1,5 +1,22 @@
 # Handoff log
 
+## 2026-12-02: Practice Lot's pages link to the App Store
+
+- **Why:** Practice Lot 1.0.0 was released on the App Store on 2026-12-02. Dexter asked for its web page to link to
+  it ("Link the Practice Lot web page to the App Store").
+- **What changed:**
+  - `practice-lot/index.html`: "Download Practice Lot from the App Store", with "Free, for iPhone and iPad, with
+    optional tips", under the lead; Apple's trademark credit line in the footer.
+  - `practice-lot/support.html` and `privacy.html`: "App Store" in the footer.
+  - `style.css`: `.store`, and `--on-accent` for its text in light and dark.
+  - Why a plain link and not Apple's badge, the wording and the link: `docs/decisions.md`, 2026-12-02.
+- **Where:** branch `claude/app-store-link`, from `main` at 0e92eff, in `.claude/worktrees/app-store-link`. Not
+  merged, pushed or published: GitHub Pages publishes `main` as soon as it's pushed, which needs Dexter's yes.
+- **Verified:** the three pages served locally, in light and dark, at 375 px and 1280 px: no sideways scroll,
+  "App Store" on one line, no console messages, and only the page, `style.css` and `icon.svg` loaded. The link opens
+  the App Store page for the visitor's country (the US and the Philippines checked). Not checked on the live site.
+- **Next:** Dexter's word to merge and push. When 1.1.0 is released, "Its 24 drills" becomes 26.
+
 ## 2026-12-01: Practice Lot's home page says 24 drills
 
 - **Why:** Practice Lot 1.0.0 goes to App Review as build 5, with the web app's three new Tricky spots drills
