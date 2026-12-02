@@ -1,5 +1,21 @@
 # Handoff log
 
+## 2026-12-02: Apple's App Store badge on Practice Lot's home page
+
+- **Why:** Dexter: "let's add it", to Apple's badge in place of the red "Download Practice Lot from the App Store"
+  button (the entry below).
+- **What changed:**
+  - `download-on-the-app-store.svg` (new): Apple's black badge, copied unchanged from Jade Gourd's website.
+  - `practice-lot/index.html`: the badge, linked to the same App Store address, then "Free, for iPhone and iPad, with
+    optional tips." The footer's trademark line is now Apple's credit lines for the badge.
+  - `style.css`: `.store-badge` and `.store-note` in place of `.store` and `--on-accent`.
+  - `README.md`: the badge file. Where it came from and Apple's rules: `docs/decisions.md`, 2026-12-02.
+- **Where:** branch `claude/app-store-badge`, from `main` at 6c0ab8a, in `.claude/worktrees/app-store-badge`. Not
+  merged or pushed yet: pushing `main` publishes it.
+- **Verified:** served locally, in light and dark, at 375 px and 1280 px: the badge loads at 143.6 × 48 px, 20 px
+  clear above and 12 px below, no sideways scroll, no console messages, and only this site's files load.
+- **Next:** Dexter's word to merge and push, then a check of the live page.
+
 ## 2026-12-02: Practice Lot's pages link to the App Store
 
 - **Why:** Practice Lot 1.0.0 was released on the App Store on 2026-12-02. Dexter asked for its web page to link to

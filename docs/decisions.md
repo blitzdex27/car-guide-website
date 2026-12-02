@@ -2,6 +2,27 @@
 
 Newest first. Record the date and reason for each decision.
 
+## 2026-12-02: Practice Lot's home page shows Apple's App Store badge
+
+Dexter: "let's add it", to Apple's "Download on the App Store" badge in place of the red button below. This replaces
+that entry's "a plain link, not the badge" and its look; its wording and its link stay.
+
+- **The file** is `download-on-the-app-store.svg`, Apple's black badge (US-UK), byte for byte the copy on Jade
+  Gourd's website (medicine-tracker `web/images/`, 10,804 bytes, SHA-256 `a26fc5b3…b99f`). Dexter downloaded it from
+  Apple with its licence on 27 November. The licence covers the badge for any of his apps on the App Store while he's
+  in the Developer Program, so Practice Lot needs no new download. It's served from here, so the site still loads
+  nothing from another site.
+- **Apple's rules** (the marketing guidelines, read 2026-12-02), and how the page meets them:
+  - Unmodified, with its grey border: the file is unchanged, with no effects or hover change. Black in dark mode
+    too, as Jade Gourd's site does: Apple's preferred badge, and its border keeps it clear on the dark page.
+  - At least 40 px tall onscreen: 48 px tall and 143.6 px wide, at 375 px and 1280 px.
+  - Clear space of a quarter of its height, 12 px: 20 px to the line above, 12 px to the line below, 16 px to the
+    page's edge on a phone.
+  - One badge per layout, not the dominant artwork: the home page has the only one, under the opening words.
+    Support and the privacy policy keep the "App Store" link in their footers.
+  - "When the App Store badge is used, credit both Apple and the Apple Logo": the home page's footer has Apple's
+    credit lines, in the words Jade Gourd's site and the dekideks site use.
+
 ## 2026-12-02: Practice Lot's pages link to the App Store with a plain link, not Apple's badge
 
 Practice Lot 1.0.0 is on the App Store (released 2026-12-02), so its home page says where to get it, and the privacy

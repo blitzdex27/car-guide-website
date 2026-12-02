@@ -9,7 +9,6 @@
   --accent: #c8102e;
   --accent-soft: #fbe7ea;
   --focus: #1f6feb;
-  --on-accent: #ffffff;
   --radius: 14px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -25,7 +24,6 @@
     --accent: #ff5a6e;
     --accent-soft: #3a1d23;
     --focus: #58a6ff;
-    --on-accent: #111418;
     color-scheme: dark;
   }
 }
@@ -90,12 +88,13 @@ li + li { margin-top: .35rem; }
 }
 .links a span { display: block; color: var(--muted); font-weight: 400; font-size: .95rem; }
 
-/* The App Store link: a plain link, not Apple's badge (docs/decisions.md, 2026-12-02). */
-.store {
-  display: block; padding: 14px 18px; border-radius: var(--radius);
-  background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 700;
-}
-.store span { display: block; font-weight: 400; font-size: .95rem; }
+/* Apple's App Store badge, as Apple made it (docs/decisions.md, 2026-12-02): no effects, at least 40 px tall, and a
+   quarter of its height clear all round. */
+.store-badge { margin: 20px 0 12px; }
+.store-badge a { display: inline-block; vertical-align: top; }
+.store-badge a:focus-visible { outline-offset: 4px; }
+.store-badge img { display: block; width: auto; height: 48px; }
+.store-note { color: var(--muted); font-size: .95rem; margin-bottom: 1.5rem; }
 
 .mail { word-break: break-all; font-weight: 600; }
 

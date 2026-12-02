@@ -24,6 +24,9 @@ nothing of Car Guide's, as the app itself names no carmaker.
 - `practice-lot/`: Practice Lot's three pages, sharing the stylesheet and the icon.
 - `style.css`: one stylesheet, light and dark, phone first.
 - `icon.svg`: the app's icon, copied from the web app's `img/icon.svg`.
+- `download-on-the-app-store.svg`: Apple's black "Download on the App Store" badge, exactly as Apple gives it, on
+  Practice Lot's home page. Never recolour, crop, animate or resize it below 40 px tall; keep a quarter of its height
+  clear around it, one per page, with Apple's credit lines in that page's footer (`docs/decisions.md`, 2026-12-02).
 - `.nojekyll`: Pages serves the files as they are.
 
 There's no build step, no script, no web font and nothing loaded from another site. To preview, open
