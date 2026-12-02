@@ -10,11 +10,13 @@
     optional tips." The footer's trademark line is now Apple's credit lines for the badge.
   - `style.css`: `.store-badge` and `.store-note` in place of `.store` and `--on-accent`.
   - `README.md`: the badge file. Where it came from and Apple's rules: `docs/decisions.md`, 2026-12-02.
-- **Where:** branch `claude/app-store-badge`, from `main` at 6c0ab8a, in `.claude/worktrees/app-store-badge`. Not
-  merged or pushed yet: pushing `main` publishes it.
+- **Where:** branch `claude/app-store-badge`, from `main` at 6c0ab8a, fast-forwarded into `main` at 4df9dbf and
+  pushed at 16:53:59 (Dexter: "Publish now"). Its worktree is removed; the branch is kept.
 - **Verified:** served locally, in light and dark, at 375 px and 1280 px: the badge loads at 143.6 × 48 px, 20 px
   clear above and 12 px below, no sideways scroll, no console messages, and only this site's files load.
-- **Next:** Dexter's word to merge and push, then a check of the live page.
+- **Live** by 16:54:50: the home page has the badge, 48 px tall, linked to the App Store page, and
+  `download-on-the-app-store.svg` is served with the same SHA-256 (10,804 bytes, `image/svg+xml`).
+- **Next:** none here. Practice Lot's page on dekideks.com is that repo's work.
 
 ## 2026-12-02: Practice Lot's pages link to the App Store
 
