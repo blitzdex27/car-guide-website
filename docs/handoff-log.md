@@ -10,12 +10,14 @@
   - `practice-lot/support.html` and `privacy.html`: "App Store" in the footer.
   - `style.css`: `.store`, and `--on-accent` for its text in light and dark.
   - Why a plain link and not Apple's badge, the wording and the link: `docs/decisions.md`, 2026-12-02.
-- **Where:** branch `claude/app-store-link`, from `main` at 0e92eff, in `.claude/worktrees/app-store-link`. Not
-  merged, pushed or published: GitHub Pages publishes `main` as soon as it's pushed, which needs Dexter's yes.
+- **Where:** branch `claude/app-store-link`, from `main` at 0e92eff, fast-forwarded into `main` at d501cec and
+  pushed at 16:22 (Dexter: "Merge and push"). Its worktree is removed; the branch is kept.
 - **Verified:** the three pages served locally, in light and dark, at 375 px and 1280 px: no sideways scroll,
   "App Store" on one line, no console messages, and only the page, `style.css` and `icon.svg` loaded. The link opens
-  the App Store page for the visitor's country (the US and the Philippines checked). Not checked on the live site.
-- **Next:** Dexter's word to merge and push. When 1.1.0 is released, "Its 24 drills" becomes 26.
+  the App Store page for the visitor's country (the US and the Philippines checked).
+- **Live** by 16:22:50: the three pages and `style.css` answer 200 with the new link and colour. On the live home
+  page at 375 px, the button opens <https://apps.apple.com/us/app/practice-lot-steer-and-park/id6840018173>.
+- **Next:** when 1.1.0 is released, "Its 24 drills" becomes 26.
 
 ## 2026-12-01: Practice Lot's home page says 24 drills
 
